@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legal - TerraNova</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #e6f2ed;
+      color: #204030;
+      margin: 0;
+      padding: 0;
+    }
+
+  </style>
+</head>
+<body>
+    <body id="top">
+  <header>
+    <a href="index.html">
+      <img src="img_/logo.png" alt="TerraNova Logo" class="logo">
+    </a>
+    <a href="account.html" class="login-btn">Login / Register</a>
+    <h1>TerraNova Adventures</h1>
+    <p>Explore Naturally. Travel Sustainably.</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="packages.html">Packages</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQs</a>
+    </nav>
+  </header>
+      
+  <nav style="margin-bottom: 10px;">
+    <ul style="list-style: none; padding-left: 0; text-align: center;">
+      <li style="display: inline; margin: 0 15px;">
+        <a href="#privacy" style="color: #2c6e49; font-weight: bold; text-decoration: underline;">Privacy</a>
+      </li>
+      <li style="display: inline; margin: 0 15px;">
+        <a href="#terms" style="color: #2c6e49; font-weight: bold; text-decoration: underline;">Terms</a>
+      </li>
+      <li style="display: inline; margin: 0 15px;">
+        <a href="#refund" style="color: #2c6e49; font-weight: bold; text-decoration: underline;">Refund</a>
+      </li>
+      <li style="display: inline; margin: 0 15px;">
+        <a href="#disclaimer" style="color: #2c6e49; font-weight: bold; text-decoration: underline;">Disclaimer</a>
+      </li>
+    </ul>
+  </nav>
+  
+  <main class="section" style="text-align: center;">   
+    <h1>Legal Information</h1>
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p>We are committed to protecting your privacy. We only collect necessary personal data to process your bookings and improve your user experience. Your information is never sold or shared with third parties. You may request access, modification, or deletion of your data at any time by contacting us.</p>
+      <p>When registering an account, you must use a valid email address and a password of at least 8 characters. Your credentials are securely encrypted.</p>
+      <p>Cookies are used to enhance your experience. You can manage cookie settings in your browser at any time.</p>      
+    </section>
+
+    <section id="terms">
+      <h2>Terms of Use</h2>
+      <p>By using this website, you agree to follow our terms and conditions. Users are expected to provide accurate information and refrain from any fraudulent activities. TerraNova reserves the right to update or cancel content and services without notice. Users are responsible for reviewing any changes regularly.</p>
+    </section>
+
+    <section id="refund">
+      <h2>Refund & Cancellation Policy</h2>
+      <p>Cancellations made at least 14 days before the travel date are eligible for a full refund. Cancellations within 14 days are subject to a 25% fee. No refunds are available within 48 hours of departure except in the case of documented emergencies or force majeure events.</p>
+    </section>
+
+    <section id="disclaimer">
+      <h2>Disclaimer</h2>
+      <p>All travel involves risk. TerraNova cannot be held responsible for delays, weather disruptions, or other factors beyond our control. We strongly recommend travel insurance for all customers. The information on this website is provided in good faith and is subject to change without notice.</p>
+    </section>
+    <section id="contact">
+        <h2>Contact & Company Info</h2>
+        <p>Email: <a href="mailto:support@terranova-adventures.co.uk">support@terranova-adventures.co.uk</a></p>
+        <p>Phone: +44 (0)23 8059 0000</p>
+        <p>Address: TerraNova HQ, GreenTech Campus, London, UK</p>
+        <p>
+          Follow us on:
+          <a href="#" target="_blank">Instagram</a> |
+          <a href="#" target="_blank">Facebook</a> |
+          <a href="#" target="_blank">X (Twitter)</a>
+        </p>
+      </section>      
+      <button id="backToTop" style="
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: #2c6e49;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      padding: 12px 16px;
+     width: max-content;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      display: none;
+      transition: all 0.3s ease;
+    ">↑</button>
+     
+    </main>
+
+  <footer>
+    <p>&copy; 2025 TerraNova Adventures | All rights reserved </a></p>
+    <p style="font-size: 0.85em; margin-top: 10px; color: #eee;">
+      Note: This is a fictitious website developed for academic demonstration purposes only.
+    </p>    
+  </footer>
+  <script>
+    const backToTop = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {
+        backToTop.style.display = "block";
+      } else {
+        backToTop.style.display = "none";
+      }
+    });
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script> 
+</body>
+</html>
